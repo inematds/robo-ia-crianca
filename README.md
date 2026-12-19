@@ -14,6 +14,8 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/robo-ia-cr
 
 🎬 Vídeo: https://www.youtube.com/shorts/2td4u5iq3MU
 
+🎬 Short — relógio infantil com IA que vira confidente: https://youtube.com/shorts/zSi33pfQI3Q
+
 ## O que tem no repositório
 
 | Arquivo | Para quê |

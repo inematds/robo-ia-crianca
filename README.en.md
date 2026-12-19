@@ -14,6 +14,8 @@ Complete guide (landing page + step-by-step instructions): **https://inematds.gi
 
 🎬 Video: https://www.youtube.com/shorts/2td4u5iq3MU
 
+🎬 Short (in Portuguese) — the AI kids’ smartwatch that becomes a confidant: https://youtube.com/shorts/zSi33pfQI3Q
+
 ## What’s in the repository
 
 | File | What it’s for |

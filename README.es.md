@@ -14,6 +14,8 @@ Guía completa (página de presentación + paso a paso): **https://inematds.gith
 
 🎬 Video: https://www.youtube.com/shorts/2td4u5iq3MU
 
+🎬 Short (en portugués) — el reloj infantil con IA que se vuelve confidente: https://youtube.com/shorts/zSi33pfQI3Q
+
 ## Qué hay en el repositorio
 
 | Archivo | Para qué sirve |
