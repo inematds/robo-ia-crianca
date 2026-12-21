@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "2td4u5iq3MU",
+   "tipo": "short",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "",
+   "data": "2026-12-21",
+   "canal": "",
+   "fonte": "manual"
+  },
+  {
    "id": "zSi33pfQI3Q",
    "titulo": "Uma criança falou 15 mil vezes num mês com este relógio. Quem escuta o seu filho? #shorts",
    "data": "2026-12-19",
@@ -10,16 +20,6 @@
    "formato": "9:16",
    "idioma": "pt",
    "fonte": "manual"
-  },
-  {
-   "id": "2td4u5iq3MU",
-   "tipo": "explicativo",
-   "formato": "16:9",
-   "idioma": "pt",
-   "titulo": "",
-   "data": "",
-   "canal": "",
-   "fonte": "pagina"
   }
  ]
 }
