@@ -28,6 +28,36 @@ Guía completa (página de presentación + paso a paso): **https://inematds.gith
 | [`ROADMAP.md`](ROADMAP.es.md) | Etapas y control parental planificado |
 | [`capa/capa.png`](capa/capa.png) | Portada del catálogo de INEMA |
 
+## Cuánto cuesta
+
+La guía, el checklist, el kit del educador y el vigía de red son gratuitos y no piden suscripción de IA. Solo pagas el robot, si quieres uno: revisa el precio en el anuncio de la tienda donde lo compres. El cerebro en casa, todavía por probar, pide una computadora tuya. El kit no cobra por uso.
+
+- **🧠 IA:** Ninguna etapa del kit usa suscripción de IA. En el cerebro en casa, la IA funciona en tu computadora, sin gastar el límite de tu plan. Ese camino todavía no se ha probado.
+- **⚙️ Programa, sin IA:** El vigía de red funciona en tu notebook Linux, sin cuenta y sin IA. El checklist y las hojas de la clase son solo para leer e imprimir.
+- **🔌 Servicio externo:** El robot de fábrica envía la voz a una IA en la nube. La guía no informa si el fabricante cobra por eso: pregunta antes de comprar.
+
+## Qué incluye el kit
+
+Este kit te ayuda a decidir con calma sobre el robot de IA, enseñarle al niño a no contarle todo y ver a dónde envía datos. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Checklist de compra y de uso (en portugués)](docs/checklist.md)**: reúne 9 preguntas para hacer antes de comprar y 7 cuidados para quien ya tiene el robot en casa.
+- **[Clase de 30 minutos](kit-educador/es/aula.md)**: guía al adulto en una clase para niños de 6 a 12 años, con el juego del cordón y acuerdos.
+- **[Hojas para imprimir](kit-educador/es/imprimir.html)**: trae listos el cartel con las 3 preguntas, la hoja de actividad y dos notas para los padres por página.
+- **[Vigía de red](vigia/vigia_robo.py)**: muestra con qué direcciones conversa el robot y cuánto envía por minuto; no lee lo que se dijo.
+- **[Red wifi para el vigía](vigia/hotspot.sh)**: convierte la computadora Linux en la wifi del robot y enumera los aparatos conectados; falta probarla en vivo.
+
+**Lo que viene incluido**
+
+- **[Actividad y nota en texto](kit-educador/es/bilhete-pais.md)**: te permite adaptar la hoja del niño y copiar el mensaje a los padres para la agenda o WhatsApp.
+- **[Kit del educador en inglés y español](kit-educador/en)**: repite la clase, la actividad, la nota y las hojas para imprimir en los dos idiomas.
+- **[Lista de empresas](vigia/dominios.json)**: relaciona nombres de sitios con la empresa dueña y su país; es corta y puedes corregirla o completarla.
+- **[Informe de ejemplo (en portugués)](vigia/exemplo/relatorio-exemplo.md)**: muestra cómo queda el resultado del vigía, con datos inventados, sin medir ningún robot real.
+- **[Prueba sin robot](vigia/teste.sh)**: comprueba en 7 pruebas si el vigía lee bien una captura de red inventada.
+- **[Guía del cerebro en casa (en portugués)](docs/cerebro-local.md)**: describe cómo intentar ejecutar la IA del robot en tu computadora; es técnica y todavía no se ha probado.
+- **[Plan del control parental](ROADMAP.es.md)**: explica lo que está planeado, como historial, horarios y alertas; nada de eso funciona todavía.
+
 ## El proceso, de principio a fin
 
 Quién lo hace: 🧠 sesión con Nei · ⚙️ script/timer · 🤖 `claude -p`

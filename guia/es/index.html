@@ -122,7 +122,7 @@
   tr:last-child td,tr:last-child th{border-bottom:none}
   td.lc{color:var(--txt)}
   .fonte{font-size:.88rem;color:var(--mut);margin-top:14px;max-width:80ch}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -166,7 +166,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En resumen</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p>Esta guía explica qué son los robots de IA baratos para niños que aparecen en marketplaces brasileños. No tienen inteligencia dentro: graban la voz (y, en algunos modelos, la imagen) y la envían por internet a servicios de IA en China, que responden con voz. Aquí verás los riesgos, un checklist para usar antes de comprar, los cuidados si ya lo compraste y un camino, todavía por probar, para que el «cerebro» funcione en tu propia computadora. No necesitas saber nada de tecnología: solo leer.</p>
   <div class="nota"><strong>Si tienes prisa:</strong> no recomendamos que un niño esté solo con el robot conectado a internet. Con un adulto al lado, por poco tiempo y para practicar inglés, puede usarlo siguiendo estos <a href="#comprou">siete cuidados</a>.</div>
 </div></section>
@@ -249,6 +249,56 @@
     <div class="card"><h3>Lee antes de comprar</h3><p>Mozilla recomienda en su guía «Privacy Not Included» leer la política de privacidad de cualquier dispositivo conectado antes de comprarlo.</p></div>
   </div>
   <p class="fonte">Fuentes: reportaje de Cybernews sobre apps de juguetes de IA, reportaje de WIRED sobre juguetes de IA en China (datos hasta octubre de 2025) y la guía «Privacy Not Included» de Mozilla. Para consultarlas, busca el nombre de la fuente junto con «AI toys».</p>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía, el checklist, el kit del educador y el vigía de red son gratuitos y no piden suscripción de IA. Solo pagas el robot, si quieres uno: revisa el precio en el anuncio de la tienda donde lo compres. El cerebro en casa, todavía por probar, pide una computadora tuya. El kit no cobra por uso.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Ninguna etapa del kit usa suscripción de IA. En el cerebro en casa, la IA funciona en tu computadora, sin gastar el límite de tu plan. Ese camino todavía no se ha probado.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>El vigía de red funciona en tu notebook Linux, sin cuenta y sin IA. El checklist y las hojas de la clase son solo para leer e imprimir.</p></div>
+<div class="cu-c"><h3>🔌 Servicio externo</h3><p>El robot de fábrica envía la voz a una IA en la nube. La guía no informa si el fabricante cobra por eso: pregunta antes de comprar.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Leer la guía y usar el checklist antes de comprar</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Imprimir las hojas y dar la clase de 30 minutos</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">solo papel y tinta</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Probar el vigía con una captura de ejemplo, sin robot</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Ver con quién conversa el robot por internet</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Opcional, por probar: montar el cerebro del robot en tu computadora</td><td data-l="Quién lo hace">🧠 IA en tu computadora</td><td data-l="Qué gasta">sin cobro por uso, si todo es local</td><td data-l="Dónde se cambia el modelo">en la configuración del servidor que instalas (fuera de este kit)</td></tr>
+</table></div>
+<p class="cu-n">La guía menciona placas sueltas de US$ 8 a 18, sin fecha y sin precio en reales; en el cerebro en casa, la configuración lista del servidor usa servicios en la nube, así que cambia cada pieza por una local.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a decidir con calma sobre el robot de IA, enseñarle al niño a no contarle todo y ver a dónde envía datos. Para eso, recibes todo lo que está en la lista de abajo. El checklist y la clase son solo para leer e imprimir; el vigía requiere una computadora Linux con Python y todavía no se ha probado con un robot de verdad.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>Checklist de compra y de uso (en portugués)</strong><span>reúne 9 preguntas para hacer antes de comprar y 7 cuidados para quien ya tiene el robot en casa.</span></div></li>
+<li><div><strong>Clase de 30 minutos</strong><span>guía al adulto en una clase para niños de 6 a 12 años, con el juego del cordón y acuerdos.</span></div></li>
+<li><div><strong>Hojas para imprimir</strong><span>trae listos el cartel con las 3 preguntas, la hoja de actividad y dos notas para los padres por página.</span></div></li>
+<li><div><strong>Vigía de red</strong><span>muestra con qué direcciones conversa el robot y cuánto envía por minuto; no lee lo que se dijo.</span></div></li>
+<li><div><strong>Red wifi para el vigía</strong><span>convierte la computadora Linux en la wifi del robot y enumera los aparatos conectados; falta probarla en vivo.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Actividad y nota en texto</strong><span>te permite adaptar la hoja del niño y copiar el mensaje a los padres para la agenda o WhatsApp.</span></div></li>
+<li><div><strong>Kit del educador en inglés y español</strong><span>repite la clase, la actividad, la nota y las hojas para imprimir en los dos idiomas.</span></div></li>
+<li><div><strong>Lista de empresas</strong><span>relaciona nombres de sitios con la empresa dueña y su país; es corta y puedes corregirla o completarla.</span></div></li>
+<li><div><strong>Informe de ejemplo (en portugués)</strong><span>muestra cómo queda el resultado del vigía, con datos inventados, sin medir ningún robot real.</span></div></li>
+<li><div><strong>Prueba sin robot</strong><span>comprueba en 7 pruebas si el vigía lee bien una captura de red inventada.</span></div></li>
+<li><div><strong>Guía del cerebro en casa (en portugués)</strong><span>describe cómo intentar ejecutar la IA del robot en tu computadora; es técnica y todavía no se ha probado.</span></div></li>
+<li><div><strong>Plan del control parental</strong><span>explica lo que está planeado, como historial, horarios y alertas; nada de eso funciona todavía.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="uso"><div class="wrap">

@@ -122,7 +122,7 @@
   tr:last-child td,tr:last-child th{border-bottom:none}
   td.lc{color:var(--txt)}
   .fonte{font-size:.88rem;color:var(--mut);margin-top:14px;max-width:80ch}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -166,7 +166,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In brief</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>This guide explains the cheap AI robots for children sold on Brazilian marketplaces. They do not have intelligence inside: they record your child’s voice (and, in some models, images) and send them over the internet to AI services in China, which reply by voice. Here you will find the risks, a checklist to use before buying, what to do if you already bought one, and a path, still to be tested, for running the “brain” on your own computer. You do not need to know anything about technology; just read on.</p>
   <div class="nota"><strong>In a hurry?</strong> We do not recommend leaving a child alone with the robot connected to the internet. With an adult nearby, for a short time to practice English, it can be used by following these <a href="#comprou">seven safety steps</a>.</div>
 </div></section>
@@ -249,6 +249,56 @@
     <div class="card"><h3>Read first</h3><p>Mozilla’s “Privacy Not Included” guide recommends reading the privacy policy for any connected device before buying.</p></div>
   </div>
   <p class="fonte">Sources: Cybernews report on AI toy apps, WIRED report on AI toys in China (data through October 2025), and Mozilla’s “Privacy Not Included” guide. To check, search for the source name together with “AI toys.”</p>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide, the checklist, the educator kit, and the network watcher are free and do not require an AI subscription. You only pay for the robot, if you want one: check the price in the listing of the store where you buy it. The brain at home, still to be tested, requires a computer of your own. The kit does not charge for use.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>No step of the kit uses an AI subscription. With the brain at home, the AI runs on your computer, without using up any plan limit. This path has not been tested yet.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The network watcher runs on your Linux laptop, with no account and no AI. The checklist and the lesson sheets are just for reading and printing.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>The factory robot sends the voice to AI in the cloud. The guide does not say whether the manufacturer charges for this: ask before you buy.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Read the guide and use the checklist before buying</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">does not use a model</td></tr>
+<tr><td data-l="Step">Print the sheets and teach the 30-minute lesson</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">only paper and ink</td><td data-l="Where to change the model">does not use a model</td></tr>
+<tr><td data-l="Step">Test the watcher with a sample capture, without a robot</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">does not use a model</td></tr>
+<tr><td data-l="Step">See who the robot talks to over the internet</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">does not use a model</td></tr>
+<tr><td data-l="Step">Optional, still to be tested: set up the robot's brain on your computer</td><td data-l="Who does it">🧠 AI on your computer</td><td data-l="What it uses">no charge for use, if everything is local</td><td data-l="Where to change the model">in the configuration of the server you install (outside this kit)</td></tr>
+</table></div>
+<p class="cu-n">The guide mentions standalone boards from US$ 8 to 18, with no date and no price in Brazilian reais; with the brain at home, the server's ready-made configuration uses cloud services, so replace each part with a local one.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you decide calmly about the AI robot, teach your child not to tell it everything, and see where it sends data. You get everything in the list below. The checklist and the lesson only need to be read and printed; the network watcher requires a Linux computer with Python and has not yet been tested with a real robot.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>Checklist for buying and using (in Portuguese)</strong><span>lists 9 questions to ask before buying and 7 safety steps for those who already have the robot at home.</span></div></li>
+<li><div><strong>30-minute lesson</strong><span>guides the adult through a lesson for children ages 6 to 12, with the string game and family agreements.</span></div></li>
+<li><div><strong>Printable sheets</strong><span>provides the ready-made poster with the 3 questions, the activity sheet, and two notes for parents per page.</span></div></li>
+<li><div><strong>Network watcher</strong><span>shows which addresses the robot talks to and how much it sends per minute; it does not read what was said.</span></div></li>
+<li><div><strong>Wi-Fi network for the watcher</strong><span>turns the Linux computer into the robot's Wi-Fi and lists the connected devices; it still needs live testing.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Activity and note as text</strong><span>lets you adapt the child's sheet and copy the message to parents into the school planner or WhatsApp.</span></div></li>
+<li><div><strong>Educator kit in English and Spanish</strong><span>repeats the lesson, the activity, the note, and the printable sheets in both languages.</span></div></li>
+<li><div><strong>Company list</strong><span>links website names to the company that owns them and its country; it is short and you can correct or add to it.</span></div></li>
+<li><div><strong>Sample report (in Portuguese)</strong><span>shows what the watcher's result looks like, with made-up data, without measuring any real robot.</span></div></li>
+<li><div><strong>Test without a robot</strong><span>checks in 7 tests whether the watcher correctly reads a made-up network recording.</span></div></li>
+<li><div><strong>Guide to the brain at home (in Portuguese)</strong><span>describes how to try running the robot's AI on your own computer; it is technical and has not yet been tested.</span></div></li>
+<li><div><strong>Parental controls plan</strong><span>explains what is planned, such as history, schedules, and alerts; none of this works yet.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="uso"><div class="wrap">

@@ -28,6 +28,36 @@ Complete guide (landing page + step-by-step instructions): **https://inematds.gi
 | [`ROADMAP.md`](ROADMAP.en.md) | Planned stages and parental controls |
 | [`capa/capa.png`](capa/capa.png) | INEMA catalog cover |
 
+## How much it costs
+
+The guide, the checklist, the educator kit, and the network watcher are free and do not require an AI subscription. You only pay for the robot, if you want one: check the price in the listing of the store where you buy it. The brain at home, still to be tested, requires a computer of your own. The kit does not charge for use.
+
+- **🧠 AI:** No step of the kit uses an AI subscription. With the brain at home, the AI runs on your computer, without using up any plan limit. This path has not been tested yet.
+- **⚙️ Software, no AI:** The network watcher runs on your Linux laptop, with no account and no AI. The checklist and the lesson sheets are just for reading and printing.
+- **🔌 External service:** The factory robot sends the voice to AI in the cloud. The guide does not say whether the manufacturer charges for this: ask before you buy.
+
+## What’s in the kit
+
+This kit helps you decide calmly about the AI robot, teach your child not to tell it everything, and see where it sends data. Here’s what you get:
+
+**The main pieces**
+
+- **[Checklist for buying and using (in Portuguese)](docs/checklist.md)**: lists 9 questions to ask before buying and 7 safety steps for those who already have the robot at home.
+- **[30-minute lesson](kit-educador/en/aula.md)**: guides the adult through a lesson for children ages 6 to 12, with the string game and family agreements.
+- **[Printable sheets](kit-educador/en/imprimir.html)**: provides the ready-made poster with the 3 questions, the activity sheet, and two notes for parents per page.
+- **[Network watcher](vigia/vigia_robo.py)**: shows which addresses the robot talks to and how much it sends per minute; it does not read what was said.
+- **[Wi-Fi network for the watcher](vigia/hotspot.sh)**: turns the Linux computer into the robot's Wi-Fi and lists the connected devices; it still needs live testing.
+
+**What comes with it**
+
+- **[Activity and note as text](kit-educador/en/bilhete-pais.md)**: lets you adapt the child's sheet and copy the message to parents into the school planner or WhatsApp.
+- **[Educator kit in English and Spanish](kit-educador/en)**: repeats the lesson, the activity, the note, and the printable sheets in both languages.
+- **[Company list](vigia/dominios.json)**: links website names to the company that owns them and its country; it is short and you can correct or add to it.
+- **[Sample report (in Portuguese)](vigia/exemplo/relatorio-exemplo.md)**: shows what the watcher's result looks like, with made-up data, without measuring any real robot.
+- **[Test without a robot](vigia/teste.sh)**: checks in 7 tests whether the watcher correctly reads a made-up network recording.
+- **[Guide to the brain at home (in Portuguese)](docs/cerebro-local.md)**: describes how to try running the robot's AI on your own computer; it is technical and has not yet been tested.
+- **[Parental controls plan](ROADMAP.en.md)**: explains what is planned, such as history, schedules, and alerts; none of this works yet.
+
 ## The process, from start to finish
 
 Who does what: 🧠 session with Nei · ⚙️ script/timer · 🤖 `claude -p`

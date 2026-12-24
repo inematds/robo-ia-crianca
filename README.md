@@ -28,6 +28,36 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/robo-ia-cr
 | [`ROADMAP.md`](ROADMAP.md) | Etapas e o controle dos pais planejado |
 | [`capa/capa.png`](capa/capa.png) | Capa do catálogo INEMA |
 
+## Quanto custa
+
+O guia, o checklist, o kit do educador e o vigia de rede são gratuitos e não pedem assinatura de IA. Você só paga o robô, se quiser um: confira o preço no anúncio da loja onde for comprar. O cérebro em casa, ainda a testar, pede um computador seu. O kit não cobra por uso.
+
+- **🧠 IA:** Nenhuma etapa do kit usa assinatura de IA. No cérebro em casa, a IA roda no seu computador, sem gastar limite de plano. Esse caminho ainda não foi testado.
+- **⚙️ Programa, sem IA:** O vigia de rede roda no seu notebook Linux, sem conta e sem IA. O checklist e as folhas da aula são só para ler e imprimir.
+- **🔌 Serviço externo:** O robô de fábrica manda a voz para IA na nuvem. O guia não informa se o fabricante cobra por isso: pergunte antes de comprar.
+
+## O que vem no kit
+
+Este kit serve para você decidir com calma sobre o robô de IA, ensinar a criança a não contar tudo a ele e ver para onde ele manda dados. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Checklist de compra e de uso](docs/checklist.md)**: lista 9 perguntas para fazer antes de comprar e 7 cuidados para quem já tem o robô em casa.
+- **[Aula de 30 minutos](kit-educador/aula.md)**: guia o adulto numa aula para crianças de 6 a 12 anos, com a brincadeira do barbante e combinados.
+- **[Folhas para imprimir](kit-educador/imprimir.html)**: traz prontos o cartaz com as 3 perguntas, a folha de atividade e dois bilhetes para os pais por página.
+- **[Vigia de rede](vigia/vigia_robo.py)**: mostra com quais endereços o robô conversa e quanto envia por minuto; não lê o que foi dito.
+- **[Rede Wi-Fi para o vigia](vigia/hotspot.sh)**: transforma o computador Linux na Wi-Fi do robô e lista os aparelhos ligados; falta testar ao vivo.
+
+**O que vem junto**
+
+- **[Atividade e bilhete em texto](kit-educador/bilhete-pais.md)**: deixa você adaptar a folha da criança e copiar o recado aos pais para a agenda ou o WhatsApp.
+- **[Kit do educador em inglês e espanhol](kit-educador/en)**: repete a aula, a atividade, o bilhete e as folhas de impressão nos dois idiomas.
+- **[Lista de empresas](vigia/dominios.json)**: liga nomes de sites à empresa dona e ao país dela; é curta e você pode corrigir ou completar.
+- **[Relatório de exemplo](vigia/exemplo/relatorio-exemplo.md)**: mostra como fica o resultado do vigia, com dados inventados, sem medir nenhum robô real.
+- **[Teste sem robô](vigia/teste.sh)**: confere em 7 testes se o vigia lê direito uma gravação de rede inventada.
+- **[Roteiro do cérebro em casa](docs/cerebro-local.md)**: descreve como tentar rodar a IA do robô no seu computador; é técnico e ainda não foi testado.
+- **[Plano do controle dos pais](ROADMAP.md)**: explica o que está planejado, como histórico, horário e alertas; nada disso funciona ainda.
+
 ## O processo, do início ao fim
 
 Quem faz: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p`

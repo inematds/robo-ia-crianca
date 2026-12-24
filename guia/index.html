@@ -122,7 +122,7 @@
   tr:last-child td,tr:last-child th{border-bottom:none}
   td.lc{color:var(--txt)}
   .fonte{font-size:.88rem;color:var(--mut);margin-top:14px;max-width:80ch}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -166,7 +166,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Este guia explica os robôs de IA baratos para criança que aparecem nos marketplaces brasileiros. Eles não têm inteligência dentro: gravam a voz (e, em alguns modelos, a imagem) e mandam pela internet para serviços de IA na China, que respondem em voz. Aqui você vê os riscos, um checklist para usar antes de comprar, os cuidados se já comprou e um caminho, ainda a testar, para que o "cérebro" rode no seu próprio computador. Não precisa saber nada de tecnologia: é só ler.</p>
   <div class="nota"><strong>Para quem tem pressa:</strong> criança sozinha com o robô ligado à internet, não recomendamos. Com um adulto junto, por pouco tempo, para treinar inglês, dá, seguindo os <a href="#comprou">sete cuidados</a>.</div>
 </div></section>
@@ -249,6 +249,56 @@
     <div class="card"><h3>Leia antes</h3><p>A Mozilla, no guia "Privacy Not Included", recomenda ler a política de privacidade de qualquer aparelho conectado antes de comprar.</p></div>
   </div>
   <p class="fonte">Fontes: reportagem da Cybernews sobre apps de brinquedos de IA, reportagem da WIRED sobre brinquedos de IA na China (dado até outubro de 2025) e o guia "Privacy Not Included" da Mozilla. Para conferir, busque o nome da fonte junto com "AI toys".</p>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia, o checklist, o kit do educador e o vigia de rede são gratuitos e não pedem assinatura de IA. Você só paga o robô, se quiser um: confira o preço no anúncio da loja onde for comprar. O cérebro em casa, ainda a testar, pede um computador seu. O kit não cobra por uso.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Nenhuma etapa do kit usa assinatura de IA. No cérebro em casa, a IA roda no seu computador, sem gastar limite de plano. Esse caminho ainda não foi testado.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>O vigia de rede roda no seu notebook Linux, sem conta e sem IA. O checklist e as folhas da aula são só para ler e imprimir.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>O robô de fábrica manda a voz para IA na nuvem. O guia não informa se o fabricante cobra por isso: pergunte antes de comprar.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Ler o guia e usar o checklist antes de comprar</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Imprimir as folhas e dar a aula de 30 minutos</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">só papel e tinta</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Testar o vigia com uma captura de exemplo, sem robô</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Ver com quem o robô conversa pela internet</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Opcional, a testar: montar o cérebro do robô no seu computador</td><td data-l="Quem faz">🧠 IA no seu computador</td><td data-l="O que gasta">sem cobrança por uso, se tudo for local</td><td data-l="Onde se troca o modelo">na configuração do servidor que você instala (fora deste kit)</td></tr>
+</table></div>
+<p class="cu-n">O guia cita placas avulsas de US$ 8 a 18, sem data e sem preço em reais; no cérebro em casa, a configuração pronta do servidor usa serviços de nuvem, então troque cada peça por uma local.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você decidir com calma sobre o robô de IA, ensinar a criança a não contar tudo a ele e ver para onde ele manda dados. Para isso, você recebe tudo o que está na lista abaixo. O checklist e a aula são só ler e imprimir; o vigia pede um computador Linux com Python e ainda não foi testado com um robô de verdade.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Checklist de compra e de uso</strong><span>lista 9 perguntas para fazer antes de comprar e 7 cuidados para quem já tem o robô em casa.</span></div></li>
+<li><div><strong>Aula de 30 minutos</strong><span>guia o adulto numa aula para crianças de 6 a 12 anos, com a brincadeira do barbante e combinados.</span></div></li>
+<li><div><strong>Folhas para imprimir</strong><span>traz prontos o cartaz com as 3 perguntas, a folha de atividade e dois bilhetes para os pais por página.</span></div></li>
+<li><div><strong>Vigia de rede</strong><span>mostra com quais endereços o robô conversa e quanto envia por minuto; não lê o que foi dito.</span></div></li>
+<li><div><strong>Rede Wi-Fi para o vigia</strong><span>transforma o computador Linux na Wi-Fi do robô e lista os aparelhos ligados; falta testar ao vivo.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Atividade e bilhete em texto</strong><span>deixa você adaptar a folha da criança e copiar o recado aos pais para a agenda ou o WhatsApp.</span></div></li>
+<li><div><strong>Kit do educador em inglês e espanhol</strong><span>repete a aula, a atividade, o bilhete e as folhas de impressão nos dois idiomas.</span></div></li>
+<li><div><strong>Lista de empresas</strong><span>liga nomes de sites à empresa dona e ao país dela; é curta e você pode corrigir ou completar.</span></div></li>
+<li><div><strong>Relatório de exemplo</strong><span>mostra como fica o resultado do vigia, com dados inventados, sem medir nenhum robô real.</span></div></li>
+<li><div><strong>Teste sem robô</strong><span>confere em 7 testes se o vigia lê direito uma gravação de rede inventada.</span></div></li>
+<li><div><strong>Roteiro do cérebro em casa</strong><span>descreve como tentar rodar a IA do robô no seu computador; é técnico e ainda não foi testado.</span></div></li>
+<li><div><strong>Plano do controle dos pais</strong><span>explica o que está planejado, como histórico, horário e alertas; nada disso funciona ainda.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="uso"><div class="wrap">
