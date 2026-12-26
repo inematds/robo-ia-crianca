@@ -16,6 +16,8 @@ Guía completa (página de presentación + paso a paso): **https://inematds.gith
 
 🎬 Short (en portugués) — el reloj infantil con IA que se vuelve confidente: https://youtube.com/shorts/zSi33pfQI3Q
 
+🎬 Short (en portugués) — panda de peluche con IA que dijo, en una prueba, dónde encontrar cuchillos: https://youtube.com/shorts/3JaSnCc9Q2A
+
 ## Qué hay en el repositorio
 
 | Archivo | Para qué sirve |

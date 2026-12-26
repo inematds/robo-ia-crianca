@@ -16,6 +16,8 @@ Complete guide (landing page + step-by-step instructions): **https://inematds.gi
 
 🎬 Short (in Portuguese) — the AI kids’ smartwatch that becomes a confidant: https://youtube.com/shorts/zSi33pfQI3Q
 
+🎬 Short (in Portuguese) — AI plush panda that said, in a test, where to find knives: https://youtube.com/shorts/3JaSnCc9Q2A
+
 ## What’s in the repository
 
 | File | What it’s for |

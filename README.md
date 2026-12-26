@@ -16,6 +16,8 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/robo-ia-cr
 
 🎬 Short — relógio infantil com IA que vira confidente: https://youtube.com/shorts/zSi33pfQI3Q
 
+🎬 Short — panda de pelúcia com IA que disse, em teste, onde achar facas: https://youtube.com/shorts/3JaSnCc9Q2A
+
 ## O que tem no repositório
 
 | Arquivo | Para quê |
